@@ -1,0 +1,12 @@
+{
+  "errors": 0,
+  "warnings": 1,
+  "issues": [
+    {
+      "code": "tier",
+      "message": "[2] is a preprint, not peer reviewed.",
+      "severity": "warning",
+      "sourceId": "src-initialization"
+    }
+  ]
+}

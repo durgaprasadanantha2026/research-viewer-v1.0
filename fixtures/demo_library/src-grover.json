@@ -1,0 +1,35 @@
+{
+  "source": {
+    "id": "src-grover",
+    "title": "A survey of Grover search",
+    "authors": ["E. Placeholder"],
+    "year": 2021,
+    "venue": "Demo Rev. Quantum Inf.",
+    "doi": "10.5555/demo.2021.004",
+    "tier": "peer_reviewed",
+    "verified": true,
+    "synthetic": true,
+    "kind": "journal",
+    "volume": "4",
+    "issue": "2",
+    "pages": "1-18",
+    "month": "9"
+  },
+  "sentences": [
+    {
+      "section": "1 Introduction",
+      "page": 1,
+      "text": "Grover search gives a quadratic speedup over classical unstructured search."
+    },
+    {
+      "section": "3 Analysis",
+      "page": 3,
+      "text": "The success probability approaches one after about pi/4 sqrt(N) iterations."
+    },
+    {
+      "section": "4 Extensions",
+      "page": 4,
+      "text": "Amplitude amplification generalizes Grover search to an unknown initial success probability."
+    }
+  ]
+}

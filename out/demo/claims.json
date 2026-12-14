@@ -1,0 +1,508 @@
+{
+  "schema": 1,
+  "ruleVersion": "1.0.0",
+  "reportId": "28c6fe723edda834",
+  "paper": {
+    "title": "demo_paper",
+    "path": "fixtures\\demo_paper.txt",
+    "sha256": "4c608469f3875598110fd4072986feeba315577dda4660018906750aafdf6f10"
+  },
+  "summary": {
+    "verdicts": {
+      "supported": 4,
+      "partially_supported": 2,
+      "contradicted": 2,
+      "unverifiable": 3,
+      "needs_source": 1
+    },
+    "severity": {
+      "error": 4,
+      "risk": 2,
+      "gap": 3,
+      "none": 3
+    },
+    "integrity": {
+      "verified": 5,
+      "misused": 3,
+      "not_found": 1,
+      "unchecked": 1,
+      "no_citation": 2
+    }
+  },
+  "coverage": {
+    "claims": 12,
+    "claimsWithEvidence": 8,
+    "claimsWithCitation": 10,
+    "anchors": 4,
+    "references": 5,
+    "referencesResolved": 4
+  },
+  "anchors": [
+    {
+      "id": "src-grover",
+      "title": "A survey of Grover search",
+      "authors": [
+        "E. Placeholder"
+      ],
+      "year": 2021,
+      "venue": "Demo Reviews of Quantum Information",
+      "doi": null,
+      "tier": "peer_reviewed",
+      "verified": true,
+      "synthetic": true
+    },
+    {
+      "id": "src-initialization",
+      "title": "Depth-aware initialization for variational circuits",
+      "authors": [
+        "C. Example"
+      ],
+      "year": 2024,
+      "venue": "arXiv preprint",
+      "doi": null,
+      "tier": "preprint",
+      "verified": true,
+      "synthetic": true
+    },
+    {
+      "id": "src-noise",
+      "title": "Noise-aware simulation of variational circuits",
+      "authors": [
+        "D. Fixture"
+      ],
+      "year": 2022,
+      "venue": "Demo Conference on Quantum Computing",
+      "doi": "10.5555/demo.2022.003",
+      "tier": "peer_reviewed",
+      "verified": true,
+      "synthetic": true
+    },
+    {
+      "id": "src-trainability",
+      "title": "Trainability of variational quantum circuits",
+      "authors": [
+        "A. Demo",
+        "B. Sample"
+      ],
+      "year": 2023,
+      "venue": "Demo Journal of Quantum Information",
+      "doi": "10.5555/demo.2023.001",
+      "tier": "peer_reviewed",
+      "verified": true,
+      "synthetic": true
+    }
+  ],
+  "references": [
+    {
+      "index": 1,
+      "raw": "A. Demo and B. Sample, \"Trainability of variational quantum circuits,\" Demo J. Quantum Inf., vol. 1, no. 1, pp. 1-10, 2023, doi: 10.5555/demo.2023.001.",
+      "title": "Trainability of variational quantum circuits",
+      "year": 2023,
+      "doi": "10.5555/demo.2023.001",
+      "sourceId": "src-trainability",
+      "resolved": true
+    },
+    {
+      "index": 2,
+      "raw": "C. Example, \"Depth-aware initialization for variational circuits,\" 2024, arXiv:2401.00002.",
+      "title": "Depth-aware initialization for variational circuits",
+      "year": 2024,
+      "doi": null,
+      "sourceId": "src-initialization",
+      "resolved": true
+    },
+    {
+      "index": 3,
+      "raw": "D. Fixture, \"Noise-aware simulation of variational circuits,\" Demo Conf. Quantum Comput., 2022, pp. 20-28, doi: 10.5555/demo.2022.003.",
+      "title": "Noise-aware simulation of variational circuits",
+      "year": 2022,
+      "doi": "10.5555/demo.2022.003",
+      "sourceId": "src-noise",
+      "resolved": true
+    },
+    {
+      "index": 4,
+      "raw": "E. Placeholder, \"A survey of Grover search,\" Demo Rev. Quantum Inf., 2021.",
+      "title": "A survey of Grover search",
+      "year": 2021,
+      "doi": null,
+      "sourceId": "src-grover",
+      "resolved": true
+    },
+    {
+      "index": 5,
+      "raw": "F. Missing, \"Quantum advantage in chemistry,\" 2020.",
+      "title": "Quantum advantage in chemistry",
+      "year": 2020,
+      "doi": null,
+      "sourceId": null,
+      "resolved": false
+    }
+  ],
+  "warnings": [
+    "Library contains synthetic demo sources: src-grover, src-initialization, src-noise, src-trainability",
+    "References not matched to a library source: [5]",
+    "4 claim(s) had no matching source sentence"
+  ],
+  "findings": [
+    {
+      "claimId": "c-bfabc12012",
+      "claim": "Further work should test depth-aware initialization on real hardware [7].",
+      "page": 1,
+      "section": "Conclusion",
+      "sectionKey": "conclusion",
+      "type": "statement",
+      "citations": [
+        7
+      ],
+      "verdict": "unverifiable",
+      "severity": "error",
+      "integrity": "not_found",
+      "confidence": 0.0,
+      "conflict": false,
+      "reason": "no related statement found in the cited or anchor sources; the cited number is not in the reference list",
+      "fix": "[7] is not in the reference list. Fix the citation.",
+      "citedSources": [],
+      "evidence": []
+    },
+    {
+      "claimId": "c-f415bcc2a1",
+      "claim": "Gradient variance increases with circuit depth for global cost functions [1].",
+      "page": 1,
+      "section": "Conclusion",
+      "sectionKey": "conclusion",
+      "type": "scaling",
+      "citations": [
+        1
+      ],
+      "verdict": "contradicted",
+      "severity": "error",
+      "integrity": "misused",
+      "confidence": 0.708,
+      "conflict": false,
+      "reason": "Trainability of variational quantum circuits: direction: claim goes up, source goes down; the cited paper does not state this",
+      "fix": "Replace with: \"The gradient variance vanishes exponentially in the number of qubits for global cost functions.\" [src-trainability]",
+      "citedSources": [
+        "src-trainability"
+      ],
+      "evidence": [
+        {
+          "sourceId": "src-trainability",
+          "sourceTitle": "Trainability of variational quantum circuits",
+          "tier": "peer_reviewed",
+          "section": "3 Results",
+          "page": 5,
+          "quote": "The gradient variance vanishes exponentially in the number of qubits for global cost functions.",
+          "score": 0.708,
+          "relation": "conflict",
+          "reason": "direction: claim goes up, source goes down"
+        }
+      ]
+    },
+    {
+      "claimId": "c-34e82a93e8",
+      "claim": "Previous work reports that gradient variance decays linearly with circuit depth [1].",
+      "page": 1,
+      "section": "Introduction",
+      "sectionKey": "introduction",
+      "type": "scaling",
+      "citations": [
+        1
+      ],
+      "verdict": "contradicted",
+      "severity": "error",
+      "integrity": "misused",
+      "confidence": 0.788,
+      "conflict": true,
+      "reason": "Trainability of variational quantum circuits: scaling: claim says linear, source says exponential; the cited paper does not state this",
+      "fix": "Replace with: \"Barren plateaus are regions where the variance of parameter gradients decays exponentially with circuit depth.\" [src-trainability]",
+      "citedSources": [
+        "src-trainability"
+      ],
+      "evidence": [
+        {
+          "sourceId": "src-trainability",
+          "sourceTitle": "Trainability of variational quantum circuits",
+          "tier": "peer_reviewed",
+          "section": "3 Results",
+          "page": 4,
+          "quote": "Barren plateaus are regions where the variance of parameter gradients decays exponentially with circuit depth.",
+          "score": 0.788,
+          "relation": "conflict",
+          "reason": "scaling: claim says linear, source says exponential"
+        },
+        {
+          "sourceId": "src-initialization",
+          "sourceTitle": "Depth-aware initialization for variational circuits",
+          "tier": "preprint",
+          "section": "3 Results",
+          "page": 5,
+          "quote": "Random initialization produces vanishing gradients once the circuit depth passes ten layers.",
+          "score": 0.429,
+          "relation": "supports",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "claimId": "c-c1c37f03de",
+      "claim": "Our optimizer reaches 99% accuracy on the benchmark [4].",
+      "page": 1,
+      "section": "Results",
+      "sectionKey": "results",
+      "type": "result",
+      "citations": [
+        4
+      ],
+      "verdict": "unverifiable",
+      "severity": "error",
+      "integrity": "misused",
+      "confidence": 0.0,
+      "conflict": false,
+      "reason": "no related statement found in the cited or anchor sources; the cited paper does not state this",
+      "fix": "[4] does not state this. Cite the source that does, or remove the claim.",
+      "citedSources": [
+        "src-grover"
+      ],
+      "evidence": []
+    },
+    {
+      "claimId": "c-efd7187fdd",
+      "claim": "Depth-aware initialization keeps the mean gradient magnitude informative in the shallow regime [2].",
+      "page": 1,
+      "section": "Abstract",
+      "sectionKey": "abstract",
+      "type": "statement",
+      "citations": [
+        2
+      ],
+      "verdict": "partially_supported",
+      "severity": "risk",
+      "integrity": "verified",
+      "confidence": 0.949,
+      "conflict": false,
+      "reason": "the source states this with a condition",
+      "fix": "Add the condition: \"Depth-aware initialization keeps the mean gradient magnitude close to its initial value in the shallow regime.\" [src-initialization]",
+      "citedSources": [
+        "src-initialization"
+      ],
+      "evidence": [
+        {
+          "sourceId": "src-initialization",
+          "sourceTitle": "Depth-aware initialization for variational circuits",
+          "tier": "preprint",
+          "section": "2 Method",
+          "page": 2,
+          "quote": "Depth-aware initialization keeps the mean gradient magnitude close to its initial value in the shallow regime.",
+          "score": 0.949,
+          "relation": "supports",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "claimId": "c-07b376a8e3",
+      "claim": "Depth-aware initialization improves the mean gradient magnitude by approximately 20% compared with random initialization [2].",
+      "page": 1,
+      "section": "Results",
+      "sectionKey": "results",
+      "type": "result",
+      "citations": [
+        2
+      ],
+      "verdict": "partially_supported",
+      "severity": "risk",
+      "integrity": "verified",
+      "confidence": 0.809,
+      "conflict": false,
+      "reason": "the source states this with a condition",
+      "fix": "Add the condition: \"Depth-aware initialization improves the mean gradient magnitude by approximately 20% in the shallow regime.\" [src-initialization]",
+      "citedSources": [
+        "src-initialization"
+      ],
+      "evidence": [
+        {
+          "sourceId": "src-initialization",
+          "sourceTitle": "Depth-aware initialization for variational circuits",
+          "tier": "preprint",
+          "section": "2 Method",
+          "page": 3,
+          "quote": "Depth-aware initialization improves the mean gradient magnitude by approximately 20% in the shallow regime.",
+          "score": 0.809,
+          "relation": "supports",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "claimId": "c-2f5dbd41f0",
+      "claim": "We assume a depolarizing noise model for all simulations.",
+      "page": 1,
+      "section": "Method",
+      "sectionKey": "method",
+      "type": "assumption",
+      "citations": [],
+      "verdict": "supported",
+      "severity": "gap",
+      "integrity": "no_citation",
+      "confidence": 0.801,
+      "conflict": false,
+      "reason": "no citation for the supporting source",
+      "fix": "Add a citation for this statement: \"Under a depolarizing noise model the measured fidelity is 0.72 after 8 layers.\" [src-noise]",
+      "citedSources": [],
+      "evidence": [
+        {
+          "sourceId": "src-noise",
+          "sourceTitle": "Noise-aware simulation of variational circuits",
+          "tier": "peer_reviewed",
+          "section": "4 Results",
+          "page": 5,
+          "quote": "Under a depolarizing noise model the measured fidelity is 0.72 after 8 layers.",
+          "score": 0.801,
+          "relation": "supports",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "claimId": "c-741867d4f1",
+      "claim": "Quantum advantage in chemistry has already been demonstrated on near-term hardware [5].",
+      "page": 1,
+      "section": "Introduction",
+      "sectionKey": "introduction",
+      "type": "statement",
+      "citations": [
+        5
+      ],
+      "verdict": "unverifiable",
+      "severity": "gap",
+      "integrity": "unchecked",
+      "confidence": 0.0,
+      "conflict": false,
+      "reason": "no related statement found in the cited or anchor sources",
+      "fix": "No verified source found. Mark this as the authors' own observation, or add a source.",
+      "citedSources": [],
+      "evidence": []
+    },
+    {
+      "claimId": "c-d69238b41d",
+      "claim": "The circuit uses 12 qubits and 40 layers.",
+      "page": 1,
+      "section": "Results",
+      "sectionKey": "results",
+      "type": "statement",
+      "citations": [],
+      "verdict": "needs_source",
+      "severity": "gap",
+      "integrity": "no_citation",
+      "confidence": 0.0,
+      "conflict": false,
+      "reason": "no citation and no matching source",
+      "fix": "Add a citation, or state this as the authors' hypothesis.",
+      "citedSources": [],
+      "evidence": []
+    },
+    {
+      "claimId": "c-d96160efb3",
+      "claim": "Barren plateaus are regions where the variance of parameter gradients decays exponentially with circuit depth [1].",
+      "page": 1,
+      "section": "Abstract",
+      "sectionKey": "abstract",
+      "type": "scaling",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "severity": "none",
+      "integrity": "verified",
+      "confidence": 1.0,
+      "conflict": false,
+      "reason": "",
+      "fix": "No change. Keep the citation.",
+      "citedSources": [
+        "src-trainability"
+      ],
+      "evidence": [
+        {
+          "sourceId": "src-trainability",
+          "sourceTitle": "Trainability of variational quantum circuits",
+          "tier": "peer_reviewed",
+          "section": "3 Results",
+          "page": 4,
+          "quote": "Barren plateaus are regions where the variance of parameter gradients decays exponentially with circuit depth.",
+          "score": 1.0,
+          "relation": "supports",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "claimId": "c-6d723e6cf9",
+      "claim": "Under this model the measured fidelity is 0.72 after 8 layers [3].",
+      "page": 1,
+      "section": "Method",
+      "sectionKey": "method",
+      "type": "result",
+      "citations": [
+        3
+      ],
+      "verdict": "supported",
+      "severity": "none",
+      "integrity": "verified",
+      "confidence": 1.0,
+      "conflict": false,
+      "reason": "",
+      "fix": "No change. Keep the citation.",
+      "citedSources": [
+        "src-noise"
+      ],
+      "evidence": [
+        {
+          "sourceId": "src-noise",
+          "sourceTitle": "Noise-aware simulation of variational circuits",
+          "tier": "peer_reviewed",
+          "section": "4 Results",
+          "page": 5,
+          "quote": "Under a depolarizing noise model the measured fidelity is 0.72 after 8 layers.",
+          "score": 1.0,
+          "relation": "supports",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "claimId": "c-836421459c",
+      "claim": "The mean gradient magnitude falls by three orders of magnitude between depth 4 and depth 12 [2].",
+      "page": 1,
+      "section": "Results",
+      "sectionKey": "results",
+      "type": "statement",
+      "citations": [
+        2
+      ],
+      "verdict": "supported",
+      "severity": "none",
+      "integrity": "verified",
+      "confidence": 1.0,
+      "conflict": false,
+      "reason": "",
+      "fix": "No change. Keep the citation.",
+      "citedSources": [
+        "src-initialization"
+      ],
+      "evidence": [
+        {
+          "sourceId": "src-initialization",
+          "sourceTitle": "Depth-aware initialization for variational circuits",
+          "tier": "preprint",
+          "section": "3 Results",
+          "page": 4,
+          "quote": "The mean gradient magnitude falls by three orders of magnitude between depth 4 and depth 12.",
+          "score": 1.0,
+          "relation": "supports",
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

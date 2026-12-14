@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "src-initialization",
+    "title": "Depth-aware initialization for variational circuits",
+    "authors": ["C. Example"],
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "tier": "preprint",
+    "verified": true,
+    "synthetic": true,
+    "kind": "preprint",
+    "month": "1",
+    "url": "https://arxiv.org/abs/2401.00002"
+  },
+  "sentences": [
+    {
+      "section": "2 Method",
+      "page": 2,
+      "text": "Depth-aware initialization keeps the mean gradient magnitude close to its initial value in the shallow regime."
+    },
+    {
+      "section": "3 Results",
+      "page": 4,
+      "text": "The mean gradient magnitude falls by three orders of magnitude between depth 4 and depth 12."
+    },
+    {
+      "section": "2 Method",
+      "page": 3,
+      "text": "Depth-aware initialization improves the mean gradient magnitude by approximately 20% in the shallow regime."
+    },
+    {
+      "section": "3 Results",
+      "page": 5,
+      "text": "Random initialization produces vanishing gradients once the circuit depth passes ten layers."
+    }
+  ]
+}

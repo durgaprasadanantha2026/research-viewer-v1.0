@@ -1,0 +1,35 @@
+{
+  "source": {
+    "id": "src-trainability",
+    "title": "Trainability of variational quantum circuits",
+    "authors": ["A. Demo", "B. Sample"],
+    "year": 2023,
+    "venue": "Demo J. Quantum Inf.",
+    "doi": "10.5555/demo.2023.001",
+    "tier": "peer_reviewed",
+    "verified": true,
+    "synthetic": true,
+    "kind": "journal",
+    "volume": "1",
+    "issue": "1",
+    "pages": "1-10",
+    "month": "3"
+  },
+  "sentences": [
+    {
+      "section": "3 Results",
+      "page": 4,
+      "text": "Barren plateaus are regions where the variance of parameter gradients decays exponentially with circuit depth."
+    },
+    {
+      "section": "3 Results",
+      "page": 5,
+      "text": "The gradient variance vanishes exponentially in the number of qubits for global cost functions."
+    },
+    {
+      "section": "4 Discussion",
+      "page": 6,
+      "text": "No existing initialization removes the barren plateau problem entirely."
+    }
+  ]
+}

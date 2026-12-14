@@ -1,0 +1,57 @@
+[
+  {
+    "number": 1,
+    "sourceId": "src-trainability",
+    "title": "Trainability of variational quantum circuits",
+    "authors": [
+      "A. Demo",
+      "B. Sample"
+    ],
+    "year": 2023,
+    "venue": "Demo J. Quantum Inf.",
+    "doi": "10.5555/demo.2023.001",
+    "url": "https://doi.org/10.5555/demo.2023.001",
+    "pageUrl": null,
+    "page": 4,
+    "domain": "doi.org",
+    "colour": "#3949ab",
+    "tier": "peer_reviewed",
+    "ieee": "A. Demo and B. Sample, \"Trainability of variational quantum circuits,\" Demo J. Quantum Inf., vol. 1, no. 1, pp. 1-10, Mar. 2023, doi: 10.5555/demo.2023.001."
+  },
+  {
+    "number": 2,
+    "sourceId": "src-initialization",
+    "title": "Depth-aware initialization for variational circuits",
+    "authors": [
+      "C. Example"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2401.00002",
+    "pageUrl": "https://arxiv.org/pdf/2401.00002#page=2",
+    "page": 2,
+    "domain": "arxiv.org",
+    "colour": "#d93025",
+    "tier": "preprint",
+    "ieee": "C. Example, \"Depth-aware initialization for variational circuits,\" 2024, arXiv:2401.00002."
+  },
+  {
+    "number": 3,
+    "sourceId": "src-noise",
+    "title": "Noise-aware simulation of variational circuits",
+    "authors": [
+      "D. Fixture"
+    ],
+    "year": 2022,
+    "venue": "Proc. Demo Conf. Quantum Comput.",
+    "doi": "10.5555/demo.2022.003",
+    "url": "https://doi.org/10.5555/demo.2022.003",
+    "pageUrl": null,
+    "page": 5,
+    "domain": "doi.org",
+    "colour": "#0b8043",
+    "tier": "peer_reviewed",
+    "ieee": "D. Fixture, \"Noise-aware simulation of variational circuits,\" in Proc. Demo Conf. Quantum Comput., 2022, pp. 20-28, doi: 10.5555/demo.2022.003."
+  }
+]

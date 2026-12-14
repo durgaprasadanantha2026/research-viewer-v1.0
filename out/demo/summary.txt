@@ -1,0 +1,6 @@
+Claims checked: 12
+Supported: 4  |  Partially supported: 2  |  Contradicted: 2
+Unverifiable: 3  |  Needs source: 1
+Severity: 4 error(s), 2 risk(s), 3 gap(s)
+Supported share: 33%
+Report ID: 28c6fe723edda834

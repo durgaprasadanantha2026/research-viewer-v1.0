@@ -1,0 +1,187 @@
+[
+  {
+    "number": 1,
+    "sourceId": "arxiv-1903.05076",
+    "title": "An initialization strategy for addressing barren plateaus in parametrized quantum circuits",
+    "authors": [
+      "Edward Grant",
+      "Leonard Wossnig",
+      "Mateusz Ostaszewski",
+      "Marcello Benedetti"
+    ],
+    "year": 2019,
+    "venue": "Quantum 3, 214",
+    "doi": "10.22331/q-2019-12-09-214",
+    "url": "https://arxiv.org/abs/1903.05076v3",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#d93025",
+    "tier": "peer_reviewed",
+    "ieee": "E. Grant, L. Wossnig, M. Ostaszewski, and M. Benedetti, \"An initialization strategy for addressing barren plateaus in parametrized quantum circuits,\" Quantum 3, 214, 2019, doi: 10.22331/q-2019-12-09-214."
+  },
+  {
+    "number": 2,
+    "sourceId": "arxiv-2011.10530",
+    "title": "On barren plateaus and cost function locality in variational quantum algorithms",
+    "authors": [
+      "Alexey Uvarov",
+      "Jacob Biamonte"
+    ],
+    "year": 2020,
+    "venue": "Journal of Physics A: Mathematical and Theoretical 54 (24), 245301",
+    "doi": "10.1088/1751-8121/abfac7",
+    "url": "https://arxiv.org/abs/2011.10530v2",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#0b8043",
+    "tier": "peer_reviewed",
+    "ieee": "A. Uvarov and J. Biamonte, \"On barren plateaus and cost function locality in variational quantum algorithms,\" Journal of Physics A: Mathematical and Theoretical 54 (24), 245301, 2020, doi: 10.1088/1751-8121/abfac7."
+  },
+  {
+    "number": 3,
+    "sourceId": "arxiv-2311.18090",
+    "title": "Parallel variational quantum algorithms with gradient-informed restart to speed up optimisation in the presence of barren plateaus",
+    "authors": [
+      "Daniel Mastropietro",
+      "Georgios Korpas",
+      "Vyacheslav Kungurtsev",
+      "Jakub Marecek"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Quantum Engineering",
+    "doi": "10.1109/tqe.2026.3663507",
+    "url": "https://arxiv.org/abs/2311.18090v3",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#8430ce",
+    "tier": "peer_reviewed",
+    "ieee": "D. Mastropietro, G. Korpas, V. Kungurtsev, and J. Marecek, \"Parallel variational quantum algorithms with gradient-informed restart to speed up optimisation in the presence of barren plateaus,\" IEEE Transactions on Quantum Engineering, 2023, doi: 10.1109/tqe.2026.3663507."
+  },
+  {
+    "number": 4,
+    "sourceId": "arxiv-2310.04255",
+    "title": "From barren plateaus through fertile valleys: Conic extensions of parameterised quantum circuits",
+    "authors": [
+      "Lennart Binkowski",
+      "Gereon Koßmann",
+      "Tobias J. Osborne",
+      "René Schwonnek",
+      "Timo Ziegler"
+    ],
+    "year": 2023,
+    "venue": "Proc. IEEE Int. Conf. Quantum Computing and Engineering (QCE), 2025",
+    "doi": "10.1109/qce65121.2025.00022",
+    "url": "https://arxiv.org/abs/2310.04255v2",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#1a73e8",
+    "tier": "peer_reviewed",
+    "ieee": "L. Binkowski, G. Koßmann, T. J. Osborne, R. Schwonnek, and T. Ziegler, \"From barren plateaus through fertile valleys: Conic extensions of parameterised quantum circuits,\" Proc. IEEE Int. Conf. Quantum Computing and Engineering (QCE), 2025, 2023, doi: 10.1109/qce65121.2025.00022."
+  },
+  {
+    "number": 5,
+    "sourceId": "arxiv-2312.09135",
+    "title": "Measurement-Induced Landscape Transitions and Coding Barren Plateaus in Hybrid Variational Quantum Circuits",
+    "authors": [
+      "Gaurav Gyawali",
+      "Sonny Rappaport",
+      "Tiago Sereno",
+      "Michael J. Lawler"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2312.09135v3",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#b06000",
+    "tier": "preprint",
+    "ieee": "G. Gyawali, S. Rappaport, T. Sereno, and M. J. Lawler, \"Measurement-Induced Landscape Transitions and Coding Barren Plateaus in Hybrid Variational Quantum Circuits,\" 2023, arXiv:2312.09135."
+  },
+  {
+    "number": 6,
+    "sourceId": "arxiv-2205.05786",
+    "title": "Beyond Barren Plateaus: Quantum Variational Algorithms Are Swamped With Traps",
+    "authors": [
+      "Eric R. Anschuetz",
+      "Bobak T. Kiani"
+    ],
+    "year": 2022,
+    "venue": "Nat. Commun. 13, 7760",
+    "doi": "10.1038/s41467-022-35364-5",
+    "url": "https://arxiv.org/abs/2205.05786v2",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#3949ab",
+    "tier": "peer_reviewed",
+    "ieee": "E. R. Anschuetz and B. T. Kiani, \"Beyond Barren Plateaus: Quantum Variational Algorithms Are Swamped With Traps,\" Nat. Commun. 13, 7760, 2022, doi: 10.1038/s41467-022-35364-5."
+  },
+  {
+    "number": 7,
+    "sourceId": "arxiv-2604.09957",
+    "title": "Mitigating Barren Plateaus in Variational Quantum Circuits through PDE-Constrained Loss Functions",
+    "authors": [
+      "Prasad Nimantha Madusanka Ukwatta Hewage",
+      "Midhun Chakkravarthy",
+      "Ruvan Kumara Abeysekara"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2604.09957v1",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#3949ab",
+    "tier": "preprint",
+    "ieee": "P. N. M. U. Hewage, M. Chakkravarthy, and R. K. Abeysekara, \"Mitigating Barren Plateaus in Variational Quantum Circuits through PDE-Constrained Loss Functions,\" 2026, arXiv:2604.09957."
+  },
+  {
+    "number": 8,
+    "sourceId": "arxiv-2305.01799",
+    "title": "Energy-dependent barren plateau in bosonic variational quantum circuits",
+    "authors": [
+      "Bingzhi Zhang",
+      "Quntao Zhuang"
+    ],
+    "year": 2023,
+    "venue": "Quantum Sci. Technol. 10 015009",
+    "doi": "10.1088/2058-9565/ad80bf",
+    "url": "https://arxiv.org/abs/2305.01799v1",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#1a73e8",
+    "tier": "peer_reviewed",
+    "ieee": "B. Zhang and Q. Zhuang, \"Energy-dependent barren plateau in bosonic variational quantum circuits,\" Quantum Sci. Technol. 10 015009, 2023, doi: 10.1088/2058-9565/ad80bf."
+  },
+  {
+    "number": 9,
+    "sourceId": "arxiv-2402.05227",
+    "title": "Batched Line Search Strategy for Navigating through Barren Plateaus in Quantum Circuit Training",
+    "authors": [
+      "Jakab Nádori",
+      "Gregory Morse",
+      "Barna Fülöp Villám",
+      "Zita Majnay-Takács",
+      "Zoltán Zimborás",
+      "Péter Rakyta"
+    ],
+    "year": 2024,
+    "venue": "Quantum 9, 1841",
+    "doi": "10.22331/q-2025-08-29-1841",
+    "url": "https://arxiv.org/abs/2402.05227v4",
+    "pageUrl": null,
+    "page": null,
+    "domain": "arxiv.org",
+    "colour": "#d93025",
+    "tier": "peer_reviewed",
+    "ieee": "J. Nádori, G. Morse, B. F. Villám, Z. Majnay-Takács, Z. Zimborás, and P. Rakyta, \"Batched Line Search Strategy for Navigating through Barren Plateaus in Quantum Circuit Training,\" Quantum 9, 1841, 2024, doi: 10.22331/q-2025-08-29-1841."
+  }
+]

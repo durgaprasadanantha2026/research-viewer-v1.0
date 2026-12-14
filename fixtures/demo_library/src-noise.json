@@ -1,0 +1,33 @@
+{
+  "source": {
+    "id": "src-noise",
+    "title": "Noise-aware simulation of variational circuits",
+    "authors": ["D. Fixture"],
+    "year": 2022,
+    "venue": "Proc. Demo Conf. Quantum Comput.",
+    "doi": "10.5555/demo.2022.003",
+    "tier": "peer_reviewed",
+    "verified": true,
+    "synthetic": true,
+    "kind": "conference",
+    "pages": "20-28",
+    "month": "6"
+  },
+  "sentences": [
+    {
+      "section": "4 Results",
+      "page": 5,
+      "text": "Under a depolarizing noise model the measured fidelity is 0.72 after 8 layers."
+    },
+    {
+      "section": "4 Results",
+      "page": 6,
+      "text": "The single-qubit error rate is the strongest predictor of fidelity loss at fixed depth."
+    },
+    {
+      "section": "5 Discussion",
+      "page": 6,
+      "text": "Fidelity decays with depth faster when readout error is included in the noise model."
+    }
+  ]
+}
