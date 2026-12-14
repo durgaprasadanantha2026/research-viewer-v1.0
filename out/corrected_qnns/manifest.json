@@ -1,0 +1,56 @@
+{
+  "title": "A Verified Synthesis of Variational Quantum Algorithms Barren Plateaus Mitigation",
+  "words": 2931,
+  "sections": [
+    {
+      "title": "Abstract",
+      "words": 247,
+      "paragraphs": 1
+    },
+    {
+      "title": "1 Introduction",
+      "words": 353,
+      "paragraphs": 3
+    },
+    {
+      "title": "2 Related Work and Literature Synthesis",
+      "words": 615,
+      "paragraphs": 4
+    },
+    {
+      "title": "3 Theoretical Framework and Mathematical Formulation",
+      "words": 600,
+      "paragraphs": 25
+    },
+    {
+      "title": "4 Methodology and Analytical Synthesis",
+      "words": 468,
+      "paragraphs": 7
+    },
+    {
+      "title": "5 Discussion, Limitations and Future Work",
+      "words": 413,
+      "paragraphs": 4
+    },
+    {
+      "title": "6 Conclusion",
+      "words": 197,
+      "paragraphs": 2
+    }
+  ],
+  "themes": [
+    "Landscape transitions and entanglement",
+    "PDE and loss-shaping remedies",
+    "Ansatz design and initialisation",
+    "Survey and empirical comparison",
+    "Applications and software stacks",
+    "Trainability and barren plateaus"
+  ],
+  "corpus": 20,
+  "citations": 9,
+  "sentencesChecked": 110,
+  "sentencesDropped": 0,
+  "engine": "auto",
+  "synthetic": false,
+  "sha256": "0da0f97b3a321f12f410daab8964eb17c8cdd4d51a92399be38123d741a35487"
+}
